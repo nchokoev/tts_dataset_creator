@@ -1,0 +1,6 @@
+gradio
+pandas
+soundfile
+numpy
+librosa
+scipy
